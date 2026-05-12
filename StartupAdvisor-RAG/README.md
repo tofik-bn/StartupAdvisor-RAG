@@ -21,4 +21,4 @@ An end‑to‑end Retrieval‑Augmented Generation (RAG) system that answers que
 4. Both answer and source chunk are returned via the UI/API.
 
 ## 🎥 Demo
-[Link to your LinkedIn post / Loom video]
+(https://www.loom.com/share/1397054a0e7646a49351beabf068a8a8)
